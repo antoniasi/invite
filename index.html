@@ -70,7 +70,7 @@
       gap: 16px;
     }
 
-    button {
+    button, .btn-wpp {
       padding: 14px 28px;
       font-size: 1.1rem;
       font-weight: 700;
@@ -79,6 +79,8 @@
       cursor: pointer;
       user-select: none;
       transition: transform 0.15s ease;
+      text-decoration: none;
+      display: inline-block;
     }
 
     .btn-yes {
@@ -94,6 +96,20 @@
       position: relative;
       z-index: 10;
       touch-action: none;
+    }
+
+    /* Botão do WhatsApp */
+    .btn-wpp {
+      background-color: #25d366;
+      color: #ffffff;
+      margin-top: 18px;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.35);
+      width: 100%;
+    }
+
+    .btn-wpp:hover {
+      transform: scale(1.04);
+      background-color: #20ba5a;
     }
 
     /* Tela de Sucesso */
@@ -173,6 +189,16 @@
         <p>⏰ <span class="highlight">Que horas?</span> a combinar</p>
         <p>✨ <span class="highlight">O que faremos?</span> Vamos até a Paulista tomar um café, depois vamos ao MIS ver a exposição <em>Dignidade e Luta da Laudelina de Campos</em>, e depois vamos nos beijar romanticamente no centro de São Paulo. ❤️</p>
       </div>
+
+      <!-- BOTÃO DE CONFIRMAÇÃO VIA WHATSAPP -->
+      <!-- Substitua 5511999999999 pelo seu DDD + Número com 55 na frente -->
+      <a 
+        href="https://wa.me/5511980843943?text=Sim%20seu%20gostoso,%20eu%20aceito!!" 
+        target="_blank" 
+        class="btn-wpp"
+      >
+        Confirmar Encontro 💬
+      </a>
     </div>
   </div>
 
